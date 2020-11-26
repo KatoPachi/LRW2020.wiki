@@ -1,4 +1,12 @@
 
+- [Research Questions](#Research-Questions)
+    - [分析アイデア](#分析アイデア)
+- [データ](#データ)
+    - [Nonblocked contributorの識別](#Nonblocked-contributorの識別)
+- [Baseline Results](#Baseline-Results)
+- [Heterogeneity](#Heterogeneity)
+- [Conclusions](#Conclusions)
+
 # Research Questions
 
 **公共財のグループサイズと寄付のインセンティブの間にどのような関係があるか？**
@@ -96,4 +104,4 @@ Warm-glowの限界効用（social effects/social benefits）によって、グ�
 
 
 -------------------------
-Zhang, Xiaoquan Michael, and Feng Zhu. 2011. “Group Size and Incentives to Contribute: A Natural Experiment at Chinese Wikipedia.” American Economic Review 101 (4): 1601–15. 
+Zhang, Xiaoquan Michael, and Feng Zhu. 2011. “Group Size and Incentives to Contribute: A Natural Experiment at Chinese Wikipedia.” American Economic Review 101 (4): 1601–15. [本文リンク](https://drive.google.com/file/d/13f1_5MbhfWHa3TiXPyl2qfDi8qMQEdWU/view?usp=sharing)
