@@ -6,6 +6,6 @@
 ## 各ページの執筆者の一覧
 
 - Hiroki Kato
-    - 
+    - [[Zhang and Zhu (2011, AER)]]: Group size and incentives to contribute: A natural experiment at chinese wikipedia
 - Reio Tanji
 - Takuma Sugiyama
