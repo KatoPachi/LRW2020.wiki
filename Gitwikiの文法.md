@@ -1,3 +1,12 @@
+- [本文](#本文)
+- [見出し](#見出し)
+- [箇条書き](#箇条書き)
+- [引用](#引用)
+- [水平線](#水平線)
+- [URLと画像の挿入](#URLと画像の挿入)
+- [Cross-reference](#Cross-reference)
+- [数式挿入](#数式挿入)
+
 # 本文
 
 ```
@@ -122,7 +131,8 @@ Gitwiki内のリンクは以下のようにできる
 # 数式挿入
 
 **Google Chrome推奨**
-Chromeの拡張機能である [MathJax Plugin for Github](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima)をダウンロードする。
+既成のGithub wikiは数式を表示する機能が備わっていない。
+そこで、Chromeの拡張機能である [MathJax Plugin for Github](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima)をダウンロードする。
 
 だたし、Github既定の文法が優先されるので、うまく表示されない時が多々あります。
 その場合は記号を変えるなどして工夫してみてください。
