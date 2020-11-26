@@ -122,7 +122,10 @@ Gitwiki内のリンクは以下のようにできる
 # 数式挿入
 
 **Google Chrome推奨**
-Chromeの拡張機能である [MathJax Plugin for Github](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima)をダウンロードする。以上です。
+Chromeの拡張機能である [MathJax Plugin for Github](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima)をダウンロードする。
+
+だたし、Github既定の文法が優先されるので、うまく表示されない時が多々あります。
+その場合は記号を変えるなどして工夫してみてください。
 
 ```
 インラインの数式は $y = x$。こんな感じで出てくるよ。
