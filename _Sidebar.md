@@ -1,4 +1,4 @@
 - Public Economics
     - [[Zhang and Zhu (2011, AER)]]
 - Sports Economics
-    - [[Sandberg (2017, Economic Journal)]]
+    - [[Sandberg (2017, the Economic Journal)]]
