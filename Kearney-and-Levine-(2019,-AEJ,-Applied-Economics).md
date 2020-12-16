@@ -23,8 +23,8 @@
 
 $$
 \begin{align*}
-\text{Outcome}_{ijc} = \beta_0 + \beta_1 \times (\text{preschool69}_{ic} \times \text{SSCov}_{j}) + \beta_2 \text{Policy} 
-+ \beta_3 X_{ijc} + \gamma_c + \gamma_s + \delta_j + \epsilon_{ijc} 
+\text{Outcome}_{ijc} = &\beta_0 + \beta_1 \times (\text{preschool69}_{ic} \times \text{SSCov}_{j}) + \beta_2 \text{Policy} \\\\
+                       &+ \beta_3 X_{ijc} + \gamma_c + \gamma_s + \delta_j + \epsilon_{ijc} 
 \end{align*}
 $$
 
