@@ -1,5 +1,4 @@
-# COMPETING IDENTITIES: A FIELD STUDY OF IN-GROUP BIAS AMONG PROFESSIONAL EVALUATORS
-
+# Early Childhood Education by Television: Lessons from Sesame Street
 - [Research Questions](##Research-Questions)
 - [Data](##Data)
 - [Results](##Results)
