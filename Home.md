@@ -8,5 +8,5 @@
 - Hiroki Kato
     - [[Zhang and Zhu (2011, AER)]]: Group size and incentives to contribute: A natural experiment at chinese wikipedia
 - Reio Tanji
-    - [[Sandberg (2017, The Economic Journal)]]
+    - [[Kearney and Levine (2019, AEJ, Applied Economics))]]
 - Takuma Sugiyama
