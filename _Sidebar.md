@@ -1,4 +1,4 @@
 - Public Economics
     - [[Zhang and Zhu (2011, AER)]]
-- Sports Economics
-    - [[Sandberg (2017, the Economic Journal)]]
+- Economics of Education
+    - [[Kearney and Levine (2019, AEJ, Applied Economics))]]
