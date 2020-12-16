@@ -1,15 +1,25 @@
 # Early Childhood Education by Television: Lessons from Sesame Street
-- [Research Questions](##Research-Questions)
-- [Data](##Data)
+- [Abstract](##Abstract)
+- [Introduction and Literature](##Introduction)
+- [Background](##Background)
+- [Methods and Data](##MethodsandData)
 - [Results](##Results)
 - [Conclusions](##Conclusions)
 
 ## Abstract
 
-- RQ: Is In-group bias act
+- RQ: 
 - Methodology: 
 - Results: 
-    - Judges are not biased in favour of either gender 
-    - Substantial biases in favour of:
-        1. athletes of their own nationality
-        2. athletes of the same nationality as the other judges
+    
+
+## Introduction
+
+
+## Background
+
+## Methods and Data
+
+## Results
+
+## Conclusions
