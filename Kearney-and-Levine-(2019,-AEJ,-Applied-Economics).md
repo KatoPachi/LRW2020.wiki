@@ -10,10 +10,9 @@
 
 - RQ: Is *Sesame Street* programming content affect children's early school attainment, ultimate educational attainment, and labor market outcomes?
 - Methodology: 
-- Results: Watching the show brought with it a sizable increase in test scores.
+- Results: Watching the show brought with it a sizable increase in test scores: relative increase in grade-in-age status.
     - The effect is more pronounced for boys and black, non-Hispanic children.
-    - 
-    
+    - The show accomplished that at a cost of around $5 per child per year.
 
 ## Introduction
 
@@ -21,6 +20,10 @@
 ## Background
 
 ## Methods and Data
+
+$$
+\text{Outcome}_{ijc} = \beta_0 + \beta_1 \times (\text{preschool69}_{ic} \times \text{SSCov}_{j} + 
+$$
 
 ## Results
 
