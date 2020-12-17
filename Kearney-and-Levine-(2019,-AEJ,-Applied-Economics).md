@@ -8,19 +8,22 @@
 
 ## Abstract
 
-- RQ: Is *Sesame Street* programming content affect children's early school attainment, ultimate educational attainment, and labor market outcomes?
-- Methodology: DID using the exogenous variation in exposure to *Sesame Street* programming.
-- Results: Watching the show brought with it a sizable increase in test scores: relative increase in grade-in-age status.
+- **RQ**: Is *Sesame Street* programming content affect children's early school attainment, ultimate educational attainment, and labor market outcomes?
+- **Methodology**: DID using the exogenous variation in exposure to *Sesame Street* programming.
+- **Results**: Watching the show brought with it a sizable increase in test scores: relative increase in grade-in-age status.
     - The effect is more pronounced for boys and black, non-Hispanic children.
     - The show accomplished that at a cost of around $5 per child per year.
 
 ## Introduction
-Kearney, Melissa S., and Phillip B. Levine. 2019. "Early Childhood Education by Television: Lessons from Sesame Street." American Economic Journal: Applied Economics, 11 (1): 318-50.
-[10.1257/app.20170300](doi)
+
 
 ## Background
 
 ## Methods and Data
+
+## Calculating Sesame Street Coverage Rates
+![image](https://user-images.githubusercontent.com/38557098/102451485-e90c8900-407b-11eb-9b72-5aa49b70ac4c.png)
+
 
 ### Empirical Specifications
 
@@ -65,5 +68,6 @@ $$
 ## Reference
 Kearney, Melissa S., and Phillip B. Levine. 2019. "Early Childhood Education by Television: Lessons from Sesame Street." American Economic Journal: Applied Economics, 11 (1): 318-50.
 
-DOI: [10.1257/app.20170300](10.1257/app.20170300)
+DOI: [10.1257/app.20170300](https://www.aeaweb.org/articles?id=10.1257/app.20170300)
+
 - Access from [here](https://drive.google.com/file/d/1ioRN80-Wt1HEXQsT-02Cv8IQOx4JMTox/view?usp=sharing)
