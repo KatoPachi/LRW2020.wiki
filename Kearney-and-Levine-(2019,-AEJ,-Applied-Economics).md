@@ -174,12 +174,38 @@ Difference in the percentage of students at grade level between the high-coverag
 
 ![image](https://user-images.githubusercontent.com/38557098/102492344-e4b09200-40b4-11eb-97f6-f53e717d09e1.png)
 
+- Children who were preschool age in 1969 and who lived in areas with greater simulated Sesame Street coverage were statistically significantly more likely to be at the grade level appropriate for their age.
+    - A 30-point increase in coverage rates would generate a 3.2 percentage point increase in the rate of grade-for-age status.
+    - With 20.3 percent of the sample behind their appropriate grade in school, the move lower the rate by around 16 percent.
+
+- Comparison to Head Start
+    - Currie and Thomas (1995): Those who attend Head Start are 47% less likely to repeat a grade relative to a sibling who did not.
+    - They did not find a statistically significant effect for African Americans.
+    - Caveat: the "academic dosage."
 
 ![image](https://user-images.githubusercontent.com/38557098/102492434-0742ab00-40b5-11eb-907a-0f1aca6f9eb6.png)
+
+- Placebo analysis: Using 1970 census: ten-years earlier.
+    - No discernable difference in the 1970 grade-for-age outcomes.
 
 ## Econometric Results: Educational Attainment and Labor Market Outcomes
 
 ![image](https://user-images.githubusercontent.com/38557098/102492494-1c1f3e80-40b5-11eb-842e-83452e02f92c.png)
+
+- First three columns: no evidence of changes in educational attainment.
+- Last three columns: take on the expected signs, significant with the 5% level.
+
+The magnitude of the effects is small: A 30 point increase in coverage rise employment by about 1 percentage point.
+- Perhaps we should not expect to see large labor market effects driven by early childhood exposure to Sesame Street.
+    - Comparison to literature
+        - Chetty et al. (2011): 0.1 standard deviation increase in reading test scores is associated with a 1.2 percent wage increase.
+        - Bogatz and Ball (1971): Sesame Street increased reading test scores of viewers by 0.36 standard deviations.
+Estimated effects are somewhat larger than that of the literature, but close ones.
+
+- Effects on grade-for-age status.
+    - Regression of the natural log of the wages in 2010 (by NLSY79) on grade-for-age status in 1979 among those born in 1962-1974.
+        - students who are in the appropriate grade in high school earn 27 percent more than those who are behind.
+        - Given 3 percentage points increase by getting more exposed to *Sesame Street* would earn a .81 percent increase in wages.
 
 # Conclusions
 
