@@ -1,12 +1,12 @@
 # Early Childhood Education by Television: Lessons from Sesame Street
-- [Abstract](##Abstract)
-- [Introduction and Literature](##Introduction)
-- [Background](##Background)
-- [Methods and Data](##MethodsandData)
-- [Results](##Results)
-- [Conclusions](##Conclusions)
+- [Abstract](#Abstract)
+- [Introduction and Literature](#Introduction)
+- [Background](#Background)
+- [Methods and Data](#Methods-and-Data)
+- [Results](#Results)
+- [Conclusions](#Conclusions)
 
-## Abstract
+# Abstract
 
 - **RQ**: Is *Sesame Street* programming content affect children's early school attainment, ultimate educational attainment, and labor market outcomes?
 - **Methodology**: DID using the exogenous variation in exposure to *Sesame Street* programming.
@@ -14,18 +14,40 @@
     - The effect is more pronounced for boys and black, non-Hispanic children.
     - The show accomplished that at a cost of around $5 per child per year.
 
-## Introduction
+# Introduction
 
+- Early childhood education
+    - To improve subsequent life outcomes, several policies have received attention.
+        - Perry Preschool, Head Start, universal prekindergarten, ...
+    - Academic research has generally supported these programmings.
+        - Duncan and Magnuson (2013)
+- *Sesame Street*
 
-## Background
+- The purpose of the paper
 
-## Methods and Data
+- Methodological Approach
+
+- Results
+
+# Background
+
+## History of Sesame Street
+
+- 
+
+## Television Technology / History of UHF
+
+## ETS Study of Sesame Street's Impacts 
+
+## Sesame Street and Head Start
+
+# Methods and Data
 
 ## Calculating Sesame Street Coverage Rates
 ![image](https://user-images.githubusercontent.com/38557098/102451485-e90c8900-407b-11eb-9b72-5aa49b70ac4c.png)
 
 
-### Empirical Specifications
+## Empirical Specifications
 
 - Two exogenous variation: across cohorts and geography in exposure to *Sesame Street* programming.
 
@@ -60,12 +82,12 @@ $$
     - Not actual viewership
     - Thus, the approach identifies an "intent-to-treat."
 
-## Results
+# Results
 
-## Conclusions
+# Conclusions
 
 ---
-## Reference
+# Reference
 Kearney, Melissa S., and Phillip B. Levine. 2019. "Early Childhood Education by Television: Lessons from Sesame Street." American Economic Journal: Applied Economics, 11 (1): 318-50.
 
 DOI: [10.1257/app.20170300](https://www.aeaweb.org/articles?id=10.1257/app.20170300)
