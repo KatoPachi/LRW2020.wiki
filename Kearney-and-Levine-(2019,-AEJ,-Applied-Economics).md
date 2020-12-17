@@ -6,6 +6,8 @@
 - [Results](#Results)
 - [Conclusions](#Conclusions)
 
+---
+
 # Abstract
 
 - **RQ**: Is *Sesame Street* programming content affect children's early school attainment, ultimate educational attainment, and labor market outcomes?
@@ -13,6 +15,7 @@
 - **Results**: Watching the show brought with it a sizable increase in test scores: relative increase in grade-in-age status.
     - The effect is more pronounced for boys and black, non-Hispanic children.
     - The show accomplished that at a cost of around $5 per child per year.
+---
 
 # Introduction
 
@@ -33,7 +36,21 @@
 
 ## History of Sesame Street
 
-- 
+- Early childhood intervention
+    - Cognitive ability is not completely inheritable (Hunt, 1961)
+    - Childhood intervention may improve academic preparation among young children.
+
+Following this legacy, *Sesame Street* was proposed in 1967, and first aired on November 10, 1969.
+
+> To foster intellectual and cultural development in preschoolers.
+(Cooney, 1967)
+
+- Broadcasts
+    - Because of a technical constraint (UHF vs. VHF), only around two-thirds of the population can watch *Sesame Street* on their televisions.
+    - Even so, *Sesame Street* became a huge success: roughly 28-36 (33-42)% of those aged from 2 to 5 watched it in 1970 (1971) (Cook et al., 1975).
+- Educational content 
+
+- Preschool attendance when *Sesame Street* first aired
 
 ## Television Technology / History of UHF
 
@@ -53,15 +70,8 @@
 
 $$
 \begin{align}
-\text{Outcome}_{ijc} = \beta_0 + \beta_1 \times & (\text{preschool69} _ {ic} \times \text{SSCov} _ j) + \beta_2 \text{Policy} _ {jc} \\\\
-& + \beta_3 X _ {ijc} + \gamma _ c \times \gamma _ s + \delta _ j + \epsilon _ {ijc}
-\end{align}
-$$
-
-$$
-\begin{align}
-\text{Outcome}_{ijc} = \beta_0 + \sum _ {c = 1967/1968} ^ {1973/1974} \beta_c & \times (\gamma _ c \times \text{SSCov} _ j) + \beta_2 \text{Policy} _ {jc} \\\\
-& +\beta_3 X _ {ijc} + \gamma _ c \times \gamma _ s + \delta _ j + \epsilon _ {ijc}
+\text{Outcome} _ {ijc} &= \beta_0 + \beta_1 \times (\text{preschool69} _ {ic} \times \text{SSCov} _ j) + \beta_2 \text{Policy} _ {jc} + \beta_3 X _ {ijc} + \gamma _ c \times \gamma _ s + \delta _ j + \epsilon _ {ijc} \tag{1} \\\\
+\text{Outcome} _ {ijc} &= \beta_0 + \sum _ {c = 1967/1968} ^ {1973/1974} \beta_c \times (\gamma _ c \times \text{SSCov} _ j) + \beta_2 \text{Policy} _ {jc} +\beta_3 X _ {ijc} + \gamma _ c \times \gamma _ s + \delta _ j + \epsilon _ {ijc} \tag{2}
 \end{align}
 $$
 
