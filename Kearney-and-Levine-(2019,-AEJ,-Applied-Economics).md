@@ -19,7 +19,7 @@
 
 # Introduction
 
-- Early childhood education
+- **Early childhood education**
     - To improve subsequent life outcomes, several policies have received attention.
         - Perry Preschool, Head Start, universal prekindergarten, ...
     - Academic research has generally supported the effects of these programs on disadvantaged children.
@@ -28,25 +28,25 @@
     - Initially aired in 1969: An immediate smash hit occurred.
         - Its fundamental goal was to reduce the educational deficits experienced by disadvantaged youth based on the preschool environment.
         - Relatively low costs to other early childhood interventions.
-        - A small-scale RCT shoes a substantial immediate impact on literacy and numeracy test scores at ages three and four.
-    However, its longer-term effects have been anonymous.
+        - A small-scale RCT shows a **substantial immediate impact on literacy and numeracy test scores** at ages three and four.
+    However, its **longer-term effects have been anonymous**.
 
-- The purpose of the paper: To conduct a large-scale examination of the impact of the introduction of *Sesame Street* on elementary school performance, including longer-term educational and labor market outcomes.
-    - Potential ability of television 
+- **The purpose of the paper**: To conduct **a large-scale examination of the impact of the introduction of** *Sesame Street* **on elementary school performance**, including longer-term educational and labor market outcomes.
+    - **Potential ability of television** 
         - Negative effects Gentzkow and Shapiro, 2008; Jensen and Oster, 2009
         - Kearney and Levine, 2014: A reality TV series on MTV reduced teen childbearing.
     
-- Methodological Approach
-    1. Geographic variation
+- **Methodological Approach**
+    1. **Geographic variation**
         - Their analysis takes advantage of the county-level variation in viewers' ability to watch *Sesame Street*.
             - Due to physical problems of the broadcasting channels (UHF vs. VHF).
-    2. Differences across birth cohorts at the time of the show's introduction.
+    2. **Differences across birth cohorts** at the time of the show's introduction.
         - Children aged under six.
     - Data: Census from the 1980, 1990, and 2000
 
-- Results
+- **Results**
     - *Sesame Street*'s introduction generated a positive impact on educational outcomes.
-        - 14% more likely to be attending the grade in the middle and high for their age.
+        - **14% more likely to be attending the grade in the middle and high** for their age.
         - Larger point estimates for boys, blacks, Hispanics.
     - Long-term outcomes
         - More likely to be employed.
@@ -57,12 +57,12 @@
 ## History of Sesame Street
 
 - Early childhood intervention
-    - Cognitive ability is not completely inheritable (Hunt, 1961)
+    - **Cognitive ability is not completely inheritable** (Hunt, 1961)
     - Childhood intervention may improve academic preparation among young children.
 
 Following this legacy, *Sesame Street* was proposed in 1967, and first aired on November 10, 1969.
 
-> To foster intellectual and cultural development in preschoolers.
+> To foster **intellectual and cultural development in preschoolers.**
 (Cooney, 1967)
 
 - Broadcasts
@@ -70,17 +70,18 @@ Following this legacy, *Sesame Street* was proposed in 1967, and first aired on 
     - Even so, *Sesame Street* became a huge success: roughly 28-36 (33-42)% of those aged from 2 to 5 watched it in 1970 (1971) (Cook et al., 1975).
 
 - Educational content 
-    - Earlier shows before *Sesame Street* did focus on teaching social skills such as getting along with others, but not on academic content.
+    - Earlier shows before *Sesame Street* did focus on teaching **social skills** such as getting along with others, but not on **academic content**.
 
 - Preschool attendance when *Sesame Street* first aired
-    - Those who attend preschool education is minority (only 9% and 19% ages 3, and 4, respectively, did so).
+    - Those who **attend preschool education is minority** (only 9% and 19% ages 3, and 4, respectively, did so).
     - Kindergarten generally only lasted half a day: children had the chance to watch *Sesame Street*.
+        - Among children age 5, 57% attended school with 83% of whom enrolled in school in half-day programs.
 
 ## Television Technology / History of UHF
 - *Sesame Street was broadcast on a UHF (ultra-high frequency) signal, not on a VHF (very-high frequency).
-    - physical reasons
+    - physical reasons (UHF is less likely to be received).
     - Federal Communications Commission moratorium, following World War II.
-- "All Channel Receiver Act": 1962
+- *"All Channel Receiver Act"*: 1962
     - required manufacturers to produce television sets that could receive both UHF and VHF signals.
     - Because TV sets were relatively expensive (roughly $700, where the median family income of <span>$</span>7,436).
 
@@ -88,20 +89,21 @@ Following this legacy, *Sesame Street* was proposed in 1967, and first aired on 
 - Educational Testing Service (ETS)'s development of *Sesame Street* to design and examine children who watched the program (Bogatz and Ball, 1971).
 1. Random assignment to disadvantaged children in many locations.
 2. Random assignment of treatments that provides cable television to low-income families.
-- Result: a sizable impact of the show on the Peabody Picture Vocabulary (PPVT) test.
+- Result: a sizable impact of the show on the [*Peabody Picture Vocabulary Test (PPVT)*](https://www.pearsonassessments.com/professional-assessments/digital-solutions/telepractice/telepractice-and-the-ppvt.html).
 
 ## Sesame Street and Head Start
 
-- Comparable intervention: *Head Start*
+- Comparable intervention: [*Head Start*](https://www.acf.hhs.gov/ohs/about/head-start)
     - Both had demonstrated evidence of short-term effectiveness (Gibbs, Ludwig, and Miller, 2013; Duncan and Magnuson, 2013; Shager et al., 2013 **and** Bogatz and Ball, 1971)
     - *Sesame Street* appeared to generate improvements in cognitive skills comparable to those of Head Start for a fraction of the cost.
     - Because of the differences in the focus of each program, we would expect similar long-term effects from *Sesame Street* as Head Start.
+        - Head Start was designed to be a comprehensive program with a variety of services.
 
 # Methods and Data
 
 ## Empirical Specifications
 
-- Two exogenous variation: across cohorts and geography in exposure to *Sesame Street* programming.
+- Two exogenous variation: across **cohorts** and **geography** in exposure to *Sesame Street* programming.
 
 $$
 \begin{align}
@@ -117,7 +119,7 @@ $$
     - $\text{Policy} _ {jc}$: potential changes that could lead to an omitted variable bias:
         - Food Stamp Program between 1961 and 1975.
         - Head Start expenditures in 1968 and 1972.
-    - All reported standard errors are clustered at the country level.
+    - All reported standard errors are clustered at the county level.
 
 - Equation (2)
     - Allowing for the effect of *Sesame Street* coverage to vary across birth cohorts.
@@ -133,14 +135,13 @@ $$
     1. Which television stations broadcast *Sesame Street* in a given area.
         - *Children's Television Workshop*: indicates stations aired *Sesame Street* in 1969/'70.
     2. What share of households in a given area: Driven by estimation.
-        1. *TV Factbook*: provides a listing of every television station.
+        1. [*TV Factbook*](https://worldradiohistory.com/Television_Factbook_Page.htm): provides a listing of every television station.
             - channel number (UHF/VHF)
             - latitude and longitude of its broadcast tower.
             - transmission signal power.
             - **County-level coverage** (categorical) for all **commercial stations**.
         2. Regress county-level coverage rates on the technical specifications of each channel.
         3. Assign to each county the simulated coverage (the highest among each station).
-
 
 ![image](https://user-images.githubusercontent.com/38557098/102479885-d5c0e400-40a2-11eb-9e5c-54e430167b5b.png)
 ![image](https://user-images.githubusercontent.com/38557098/102484092-13c10680-40a9-11eb-91cd-fe01c89b86c6.png)
@@ -149,17 +150,19 @@ $$
 
 - Individual-level microdata from the 1980, 1990, and 2000 US Census of Population (IPUMS-USA).
     - restricted to those born between 1959 and 1968.
-        1. Use the 1980 census to examine elementary school performance as captured by "grade-for-age" status.
-        2. Use the 1990 census to measure ultimate educational attainment.
-        3. Use the 2000 census to measure labor market outcomes (employment, hourly wage, and poverty status).
+        1. Use the 1980 census to examine **elementary school performance as captured by "grade-for-age" status**.
+        2. Use the 1990 census to measure **ultimate educational attainment**.
+        3. Use the 2000 census to measure **labor market outcomes** (employment, hourly wage, and poverty status).
 ![image](https://user-images.githubusercontent.com/38557098/102488234-158dc880-40af-11eb-8cd5-8967b10e541e.png)
 
 - An Issue of Migration
     - They cannot know the state and county of residence in 1969.
         - An alternative is the birthplace: only State-level, not county.
     - To deal with this problem, they restrict the samples to those whose recorded state of residence in the census is the same as their state of birth.
-        - assume that the interstate mobility since birth is unrelated to *Sesame Street* coverage in 1969.
+        - assume that **the interstate mobility since birth is unrelated to** *Sesame Street* **coverage in 1969.**
         - 1979 National Longitudinal Survey of Youth (NLSY79) suggests the assumptions be reasonable. 
+
+![image](https://user-images.githubusercontent.com/38557098/103070299-95aeb380-4604-11eb-9b07-8f8af8d63bcb.png)
 
 # Results
 
@@ -176,11 +179,11 @@ Difference in the percentage of students at grade level between the high-coverag
 ![image](https://user-images.githubusercontent.com/38557098/102492344-e4b09200-40b4-11eb-97f6-f53e717d09e1.png)
 
 - Children who were preschool age in 1969 and who lived in areas with greater simulated Sesame Street coverage were statistically significantly more likely to be at the grade level appropriate for their age.
-    - A 30-point increase in coverage rates would generate a 3.2 percentage point increase in the rate of grade-for-age status.
+    - **A 30-point increase in coverage rates would generate a 3.2 percentage point increase in the rate of grade-for-age status**.
     - With 20.3 percent of the sample behind their appropriate grade in school, the move lower the rate by around 16 percent.
 
 - Comparison to Head Start
-    - Currie and Thomas (1995): Those who attend Head Start are 47% less likely to repeat a grade relative to a sibling who did not.
+    - Currie and Thomas (1995): Those who attend Head Start are **47% less likely to repeat a grade relative to a sibling who did not**.
     - They did not find a statistically significant effect for African Americans.
     - Caveat: the "academic dosage."
 
@@ -207,6 +210,17 @@ Estimated effects are somewhat larger than that of the literature, but close one
     - Regression of the natural log of the wages in 2010 (by NLSY79) on grade-for-age status in 1979 among those born in 1962-1974.
         - students who are in the appropriate grade in high school earn 27 percent more than those who are behind.
         - Given 3 percentage points increase by getting more exposed to *Sesame Street* would earn a .81 percent increase in wages.
+
+# Analysis of High School and Beyond Data
+
+- **A limitation of the analysis**: they cannot capture specific mechanisms.
+- *High School and Beyond (HSB) survey
+    - A school-based survey of around 60,000 students in 1980 that includes:
+        - test scores, school grades, and self-reported measures of self-esteem.
+    - Reverse engineering to identify the county locations of the school.
+
+![image](https://user-images.githubusercontent.com/38557098/103072840-bdece100-4609-11eb-9823-094f4939c1df.png)
+
 
 # Conclusions
 
