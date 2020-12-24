@@ -22,11 +22,12 @@
 - Early childhood education
     - To improve subsequent life outcomes, several policies have received attention.
         - Perry Preschool, Head Start, universal prekindergarten, ...
-    - Academic research has generally supported these programmings.
+    - Academic research has generally supported the effects of these programs on disadvantaged children.
         - Duncan and Magnuson (2013)
 - *Sesame Street*: perhaps the biggest, yet least costly intervention.
-    - Initially aired in 1969
+    - Initially aired in 1969: An immediate smash hit occurred.
         - Its fundamental goal was to reduce the educational deficits experienced by disadvantaged youth based on the preschool environment.
+        - Relatively low costs to other early childhood interventions.
         - A small-scale RCT shoes a substantial immediate impact on literacy and numeracy test scores at ages three and four.
     However, its longer-term effects have been anonymous.
 
