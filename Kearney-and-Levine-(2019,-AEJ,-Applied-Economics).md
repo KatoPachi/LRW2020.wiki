@@ -211,7 +211,7 @@ Estimated effects are somewhat larger than that of the literature, but close one
         - students who are in the appropriate grade in high school earn 27 percent more than those who are behind.
         - Given 3 percentage points increase by getting more exposed to *Sesame Street* would earn a .81 percent increase in wages.
 
-# Analysis of High School and Beyond Data
+## Analysis of High School and Beyond Data
 
 - **A limitation of the analysis**: they cannot capture specific mechanisms.
 - *High School and Beyond (HSB) survey
