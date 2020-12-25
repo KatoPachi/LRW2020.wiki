@@ -221,6 +221,11 @@ Estimated effects are somewhat larger than that of the literature, but close one
 
 ![image](https://user-images.githubusercontent.com/38557098/103072840-bdece100-4609-11eb-9823-094f4939c1df.png)
 
+- Limitations
+    1. A substantial minority of students do not advance through the educational system on pace with their birth cohort.
+    2. The data omits students that had dropped out already.
+
+The effects of *Sesame Street* may fade by the time they reached the latter stages, but the result is not conclusive.
 
 # Conclusions
 
