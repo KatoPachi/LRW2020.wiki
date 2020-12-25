@@ -214,7 +214,7 @@ Estimated effects are somewhat larger than that of the literature, but close one
 ## Analysis of High School and Beyond Data
 
 - **A limitation of the analysis**: they cannot capture specific mechanisms.
-- *High School and Beyond (HSB) survey
+- [**High School and Beyond (HSB)**](https://nces.ed.gov/surveys/hsb/) survey
     - A school-based survey of around 60,000 students in 1980 that includes:
         - test scores, school grades, and self-reported measures of self-esteem.
     - Reverse engineering to identify the county locations of the school.
