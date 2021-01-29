@@ -2,3 +2,4 @@
     - [[Zhang and Zhu (2011, AER)]]
 - Economics of Education
     - [[Kearney and Levine (2019, AEJ, Applied Economics)]]
+    - [[Hall, Lundin, and Sibbmark (2021, Labour Economics)]]
