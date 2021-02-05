@@ -122,7 +122,7 @@ $$y _ {isc} = \alpha _ 0 + \beta _ 1 \textit{ICT program} _ {sc} + \beta _ 2 X _
 - $y _ {isc}$: individuals' grade on the national standardized test in mathematics, Swedish or English at the end of 9th grade.
 - $\textit{ICT program} _ {sc}$: takes one if he/she attend school with 1:1 program at the beginning of grade 7.
     - 91% of the students stay enrolled in the same school until graduation.
-    - Replaced by indicateor by semester: $\textit{ICT semesters} _ {sc}$
+    - Replaced by indicator by semester: $\textit{ICT semesters} _ {sc}$
 
 ![image](https://user-images.githubusercontent.com/38557098/106214580-6a764000-6212-11eb-9a09-ee8ef34f9dc4.png)
 
