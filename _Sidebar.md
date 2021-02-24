@@ -3,3 +3,5 @@
 - Economics of Education
     - [[Kearney and Levine (2019, AEJ, Applied Economics)]]
     - [[Hall, Lundin, and Sibbmark (2021, Labour Economics)]]
+- Development Economics
+    - [[Iacovone, Maloney, and McKenzie (2020, REStud)]]
