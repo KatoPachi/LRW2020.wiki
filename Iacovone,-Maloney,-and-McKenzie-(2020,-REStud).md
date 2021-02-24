@@ -40,7 +40,29 @@
     - Most of the literature has focused on short training courses and microenterprises (McKenzie 2020)
     - The potential of individualized consulting: Bruhn et al. (2018), Higuchi et al. (2017)
 2. Interfirm interactions and social learning.
-    - emerging literature: Cai and Szenidl, 2018; Chatterji et al., 2018; Lafortune et al. 2018).
+    - emerging literature: Cai and Szenidl, 2018; Chatterji et al., 2018; Lafortune et al. 2018; Dalton et al., 2018; Ray, 2006; Brooks et al., 2018).
     - This paper is distinguished with them by working SMEs that are more complex organization.
-        - 
+        - Interaction with other firm owners + with specialized staff.
+    - Many practices are not adopted (Bloom et al., 2013): Adoption of new practices is correlated with the overall learning of the group.
 3. How to scale-up policies from promising researcher pilot studies.
+
+# Context and Sample
+- Labor productivity in Columbia is low: equivalent to 1/4 of the U.S.
+
+## Launch of *Programa de Extensionismo Tecnológico* (2012)
+- Offers assistance in improving production practices in order to improve profitability, productivity, and competitiveness, for free.
+- **Auto-parts** sector was chosen as the subjects of the field experiment for:
+    - sufficient numbers of firms
+    - a number of locations
+    - potential for growth
+    - similar enough to other industrial sectors.
+- The sector consists largely of second-tier suppliers and employs approximately 25,000 workers.
+    - exports about $US500 million each year.
+- Firms that are legally registered, in business for at least two yrs, a first or second-tier supplier to the automobile industry are eligible.
+- Market failure problems:
+    1. Many badly managed firms do not know they are badly managed.
+    2. They cannot identify which providers can offer good services, lack the financial resources and insurance.
+- 218 firms applied and 159 proceeded to the experiment.
+
+## Random assignment and firm characteristics
+
