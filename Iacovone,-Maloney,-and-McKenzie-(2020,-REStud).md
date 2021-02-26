@@ -113,7 +113,7 @@ scored on a five-point scale.
 - All firms, including the control, received a diagnostic as the first phase.
     - Two-week programs by a team of 6 consultants to evaluate the 141 individual management practices.
     - work with the leaders to finish with a report that analyzed managerial practices for each area, KPI for each area, and recommended practices to prioritize.
-- Cost US$3,553 per firm.
+- Cost US\$3,553 per firm.
 - identifies priority practices to be improved by management with the accompaniment of the consultants.
     - Some of the priority areas for improvement in each of the five areas were common to many firms.
 
@@ -124,7 +124,7 @@ scored on a five-point scale.
     - 20-hour training to the person in the firm
     - Individual consulting to help the firms implement the improvement plan developed in the diagnostic phase.
     - Monthly meetings to improve and re-define priorities.
-- Total of 500 hours and cost US$28,950 per firm.
+- Total of 500 hours and cost US\$28,950 per firm.
 
 ## Group Consulting Treatment
 
@@ -149,3 +149,73 @@ scored on a five-point scale.
     - It is more difficult to directly verify changes made in logistics and production: firms are to bring the photos to the group meetings.
         - Monthly visits by the consultants.
     - Cost US$10,500 per firm: 408 hours of consultants. 
+
+# Take-up, Data-sources, and Attrition
+
+- 86.8% and 75.4% of the firms assigned to individual and group interventions, respectively, started programs. 67.9% of those assigned to the group treatment completed it.
+
+## Data Sources
+
+- Baseline: collected from the application form and diagnostic phase and covered firm characteristics in 2013.
+- Three types of follow-up data.
+    1. data management practices in the firm.
+        - Anexo K management score collected by the CNP in-person visits.
+    2. Key performance indicators (KPIs) from the firms collected in-person visits.
+        - Innovations for Poverty Action provides an independent check and assistance in collecting data directly from the firms.
+    3. Administrative data sources
+        - PILA (Unified Register of Contributions): employment outcome
+            - health, pensions, and disability insurance paid for workers.
+            - Monthly data from pre-intervention through the end of December 2018.
+        - The annual manufacturing survey (EAM).
+            - mandatory survey for establishment with more than 10 employees.
+            - annual sales, value-added, profits, and labor productivity measures from 2010 to 2018.
+            - Smaller and younger firms were less likely to be matched.
+
+# Impact on Management Practices
+
+![image](https://user-images.githubusercontent.com/38557098/109233168-c1b90180-780c-11eb-97db-78c398bf056b.png)
+![image](https://user-images.githubusercontent.com/38557098/109233233-dac1b280-780c-11eb-89bf-6a757e0c3f84.png)
+
+$$
+\begin{align*}
+\textit{AnexoK} _ {i, k} =& \alpha + \beta_1 \textit{Individual} _i \times \textit{During} _ t + \beta _ 2 \textit{Individual} _ i \times \textit{Post} _t \\\\
+&+ \gamma_1 \times \textit{Group} _ i \times \text{During} _ t + \beta \gamma _ 2 \textit{Group} _ i \times \textit{Post} _ t + \sum _ {g = 1} ^ {53} \delta _ g \mathbb{1} (i \in g) + \theta \textit{Post}_t + \rho \textit{Anexo K} _ {i, 1} + \epsilon
+\end{align*}
+$$
+
+- $t$ indicates three periods: baseline, during the intervention, and post-intervention.
+- ANCOVA regression (McKenzie, 2012): controls for the randomization triplets and the baseline level of management practices.
+
+![image](https://user-images.githubusercontent.com/38557098/109234422-08a7f680-780f-11eb-9bd5-a3848409ca96.png)
+
+- Four key evidences
+    1. Both treatment effect is significant,
+    2. Effects of the treatment persist for at least one year post-intervention.
+    3. The size of impacts (8-10 percentage points) is similar to one another.
+    4. one-third of the Bloom et al. (2013), but twice the size of McKenzie and Woodruff (2014).
+
+# Impacts on Firm Outcomes
+
+![image](https://user-images.githubusercontent.com/38557098/109237162-65f27680-7814-11eb-99e4-025b9c7e0b4f.png)
+
+- Group: A statistically significant increase in employment of 6 workers post-treatment, or 12 percent.
+
+![image](https://user-images.githubusercontent.com/38557098/109239806-9c7ec000-7819-11eb-9c99-a89235ae687f.png)
+
+## Cost-Benefit and to Policy Maker Expectations.
+
+- Both treatments succeeded to a similar magnitude in improving the set of management practices, and about firm performance outcomes (firm size) for the group treatment, group treatments superior to the individual treatment.
+    - USD10,500 per firm for group, while US$28950 per firm for the individual.
+    - Firms specialize in different products, suggesting that the internal validity of the estimates should not be invalidated by spillovers.
+    - depreciation of the peso.
+
+## Possible Mechanisms
+
+1. Small sample problem prevents from controlling firm heterogeneity
+    - Positive and significant impacts of the individual treatment on all at the performance measures.
+2. Group treatment does have a larger impact.
+    - group treatment may provide a way for the improvement that will persist longer, or delivers additional benefits.
+# Conclusions
+
+- Group treatment model may lower the cost of delivery and also results in an increase in firm performance and firm productivity.
+- Small sample size problem prevents them from offering detailed recommendations as to what types of firms it best works.
